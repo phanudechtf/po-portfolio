@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ภาณุเดช ทองเฟื่อง — Full-stack Developer · ระบบงานภายในองค์กร (ERP / Workflow)</title>
+<meta name="description" content="Portfolio ของภาณุเดช ทองเฟื่อง Full-stack Developer ผู้พัฒนาระบบงานภายในองค์กรเพื่อทดแทนงานเอกสารและ Excel เช่น ใบแจ้งซ่อม ทะเบียนทรัพย์สิน ใบสมัครงาน และแบบประเมิน">
+<meta property="og:title" content="ภาณุเดช ทองเฟื่อง — Full-stack Developer · ระบบงานภายในองค์กร">
+<meta property="og:description" content="Full-stack dev who turns paper and Excel processes into in-house business systems — ERP, workflow, internal tools.">
+<meta property="og:image" content="https://phanu-portfolio.vercel.app/photo.png">
+<meta property="og:url" content="https://phanu-portfolio.vercel.app/">
+<meta name="theme-color" content="#13294b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">ข้ามไปยังส่วนผลงาน</a>
+
+<!-- shared SVG arrow markers for the architecture diagrams -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd6"/></marker>
+    <marker id="arrow-s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2f6fd6"/></marker>
+  </defs>
+</svg>
+
+<nav class="nav" aria-label="เมนูหลัก">
+  <div class="wrap">
+    <a class="brand" href="#top">ภาณุเดช ท.</a>
+    <ul>
+      <li><a href="#work">ผลงาน</a></li>
+      <li><a href="#how">แนวทางการทำงาน</a></li>
+      <li class="hide-sm"><a href="#other">ผลงานอื่น</a></li>
+      <li class="hide-sm"><a href="#skills">ทักษะ</a></li>
+      <li><a href="#contact">ติดต่อ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="photo"><img src="photo.png" alt="รูปถ่ายภาณุเดช ทองเฟื่อง" width="180" height="180"></div>
+    <div>
+      <h1>ภาณุเดช ทองเฟื่อง</h1>
+      <div class="en-name" lang="en">Phanudech Thongfueang</div>
+      <div class="role">FULL-STACK DEVELOPER · ระบบงานภายในองค์กร (ERP / Workflow) · Web และ Mobile App</div>
+      <p class="pitch">พัฒนาระบบงานภายในองค์กรเพื่อทดแทนงานเอกสารและ Excel เช่น ใบแจ้งซ่อม ทะเบียนทรัพย์สิน ใบสมัครงาน และแบบประเมิน ตั้งแต่การรับความต้องการจากเจ้าของงานจนถึงการนำระบบขึ้นใช้งานจริง</p>
+      <p class="pitch-en" lang="en">Full-stack dev who turns paper and Excel processes into in-house business systems — from the owner's brief to a working system.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="files/Resume-Phanudech-TH.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Resume (ไทย)</a>
+        <a class="btn btn-ghost" href="files/Resume-Phanudech-EN.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Resume (EN)</a>
+        <a class="btn btn-ghost" href="https://github.com/phanudechtf" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="btn btn-ghost" href="mailto:phanudech.tf@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>อีเมล</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="stats wrap" aria-label="สรุปผลงานเป็นตัวเลข">
+  <ul>
+    <li><b>1+ ปี</b><span>ประสบการณ์ Full-stack</span></li>
+    <li><b>3</b><span>ระบบที่พัฒนาด้วยตนเอง (UX/UI → API)</span></li>
+    <li><b>5 คน</b><span>ทีม Dev ที่ทำงานร่วมกันผ่าน PR Review</span></li>
+    <li><b>4</b><span>ระบบที่พัฒนาให้บริษัท (ERP · IoT · รับสมัครงาน · แบบประเมิน)</span></li>
+  </ul>
+</div>
+
+<main>
+
+<!-- ======================= OVERVIEW ======================= -->
+<section id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2 class="sec-title" id="work-title">ผลงานเด่น</h2>
+    <p class="sec-lead">ผลงานจากการปฏิบัติงานจริงในบริษัท โดยระบุชัดเจนว่าส่วนใดพัฒนาด้วยตนเอง และส่วนใดเป็นงานของทีม</p>
+
+    <div class="cards">
+      <a class="card" href="#case-erp">
+        <div class="badges"><span class="badge team">ERP ของทีม</span><span class="badge">โมดูลซ่อมบำรุง + Flutter</span></div>
+        <h3>ERP: งานซ่อมบำรุงและทรัพย์สิน พร้อมแอปพลิเคชันมือถือ</h3>
+        <p>Workflow ใบแจ้งซ่อม รับเรื่อง → อนุมัติ → ซ่อมเสร็จ → ตรวจรับ ใช้งานได้ทั้งเว็บและแอปพลิเคชัน โดยควบคุมสิทธิ์จากฝั่ง Server</p>
+        <span class="more">อ่าน Case Study →</span>
+      </a>
+      <a class="card" href="#case-recruit">
+        <div class="badges"><span class="badge solo">พัฒนาด้วยตนเอง</span><span class="badge">UX/UI → Full-stack</span></div>
+        <h3>เว็บไซต์บริษัท + ระบบรับสมัครงาน</h3>
+        <p>ฟอร์มสมัครงาน 5 ขั้นตอน สร้างใบสมัคร PDF ตามแบบฟอร์มของบริษัทโดยอัตโนมัติ และ Dashboard สำหรับฝ่าย HR</p>
+        <span class="more">อ่าน Case Study →</span>
+      </a>
+      <a class="card" href="#case-iot">
+        <div class="badges"><span class="badge team">ทีมนักพัฒนา 5 คน</span><span class="badge">Frontend 41 + Backend 19 PRs</span></div>
+        <h3>IoT Platform จัดการโคมไฟถนน</h3>
+        <p>แผนที่แสดงสถานะโคม การสั่งงานและหรี่ไฟ การแจ้งเตือน Fault สิทธิ์การใช้งาน 3 ระดับ และการนำเข้า Excel พร้อมตรวจสอบข้อมูล</p>
+        <span class="more">อ่าน Case Study →</span>
+      </a>
+      <a class="card" href="#case-survey">
+        <div class="badges"><span class="badge solo">พัฒนาด้วยตนเอง</span><span class="badge">Frontend + API</span></div>
+        <h3>ระบบประเมินความพึงพอใจลูกค้า</h3>
+        <p>แบบประเมิน 4 หมวด สรุปคะแนนรายแผนกและรายพนักงาน และส่งออกรายงาน</p>
+        <span class="more">อ่าน Case Study →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= HOW I WORK ======================= -->
+<section id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="eyebrow">How I work</div>
+    <h2 class="sec-title" id="how-title">แนวทางการทำงาน</h2>
+    <p class="sec-lead">เหมาะสำหรับองค์กรที่ต้องการนักพัฒนาซึ่งรับความต้องการจากผู้บริหารหรือเจ้าของงานโดยตรง และสามารถออกแบบระบบได้ด้วยตนเอง</p>
+    <ol class="steps">
+      <li>
+        <h3>วิเคราะห์ความต้องการและออกแบบโครงสร้างระบบ</h3>
+        <p>รวบรวมความต้องการจากเจ้าของงานและผู้ใช้งานจริง แล้วนำมาออกแบบเป็นขั้นตอนการทำงาน (Workflow) สิทธิ์การใช้งาน และโครงสร้างข้อมูล เช่น ขั้นตอนการอนุมัติใบแจ้งซ่อม</p>
+      </li>
+      <li>
+        <h3>พัฒนาอย่างเป็นระบบผ่าน Git และ Pull Request</h3>
+        <p>แบ่งงานเป็นส่วนย่อย พัฒนาบน Branch แยก และส่ง Pull Request ให้ทีมตรวจสอบก่อนรวมเข้าระบบหลัก ปัจจุบันมีผลงานรวม 134 Pull Requests ใน 6 Repositories</p>
+      </li>
+      <li>
+        <h3>ใช้ AI เป็นเครื่องมือช่วยพัฒนา โดยรับผิดชอบคุณภาพงานด้วยตนเอง</h3>
+        <p>ใช้ Claude Code เป็นประจำเพื่อช่วยศึกษาโค้ดเดิม ร่างโค้ด และลดงานที่ทำซ้ำ โดยเป็นผู้กำหนดโครงสร้าง ตรวจสอบโค้ด และทดสอบก่อนนำขึ้นใช้งานทุกครั้ง</p>
+      </li>
+      <li>
+        <h3>ส่งมอบงานและปรับปรุงตามผลตอบรับ</h3>
+        <p>ติดตามผลหลังการใช้งานและปรับปรุงระบบอย่างต่อเนื่อง เช่น ปรับระบบ IoT หลังรอบทดสอบก่อนเปิดใช้งาน และปรับแบบประเมินให้สอดคล้องกับแบบฟอร์มมาตรฐานฉบับใหม่ของบริษัท</p>
+      </li>
+    </ol>
+    <p class="sec-lead" style="margin-top:20px"><strong>ทักษะที่อยู่ระหว่างพัฒนา:</strong> การเขียน Automated Test สำหรับส่วนที่สำคัญของระบบ การกำหนด Type ใน TypeScript ให้รัดกุมยิ่งขึ้น (ลดการใช้ <code>any</code>) และการเขียนคำอธิบาย Pull Request ให้ครบถ้วน</p>
+  </div>
+</section>
+
+<section aria-label="Case studies">
+  <div class="wrap">
+
+<!-- ======================= CASE 1: ERP ======================= -->
+  <article class="case" id="case-erp">
+    <div class="case-head">
+      <div class="case-num">CASE 01</div>
+      <h3>ERP — โมดูลงานซ่อมบำรุงและทรัพย์สิน พร้อมแอปพลิเคชัน Flutter</h3>
+      <div class="badges">
+        <span class="badge team">ERP เป็นระบบของทีม</span>
+        <span class="badge">Web 26 PRs</span>
+        <span class="badge">API 28 PRs</span>
+        <span class="badge">Flutter 1 PR (+1,424 บรรทัด)</span>
+      </div>
+      <div class="tags"><span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span><span class="tag">Flutter</span><span class="tag">Dart</span></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h4>ความต้องการ</h4>
+        <p>ERP เป็นระบบที่ทุกแผนกในบริษัทใช้งานร่วมกันผ่านกระดานงานกลางขององค์กร</p>
+        <p>ฝ่ายซ่อมบำรุงต้องการติดตามงานซ่อมเครื่องจักรและยานพาหนะของบริษัท ได้แก่ ผู้แจ้ง ผู้รับเรื่อง ผู้อนุมัติ วันที่ซ่อมเสร็จ และสถานะการตรวจรับของผู้แจ้ง รวมถึงต้องมีประวัติการซ่อมบำรุงของทรัพย์สินแต่ละรายการ</p>
+        <p>เนื่องจากช่างปฏิบัติงานหน้างาน ระบบจึงต้องรองรับ Workflow เดียวกันบนมือถือ พร้อมแนบรูปภาพก่อนและหลังการซ่อม</p>
+      </div>
+      <div>
+        <h4>บทบาทหน้าที่</h4>
+        <div class="role-box">
+          <p><strong>งานในระบบ ERP ของทีม</strong> — รับผิดชอบโมดูลซ่อมบำรุงและทะเบียนทรัพย์สิน ทั้งหน้าเว็บ API และฟีเจอร์ใบแจ้งซ่อมบนแอป Flutter (1 PR, +1,424 บรรทัด)</p>
+          <p>PR ส่วนที่เหลือใน ERP (รวม 54 PRs) ได้แก่ รายงานและแบบฟอร์มเอกสารอื่น รวมถึง API ของเว็บไซต์บริษัท</p>
+        </div>
+      </div>
+    </div>
+
+    <h4>แนวทางและการตัดสินใจหลัก</h4>
+    <ul>
+      <li><strong>กำหนด Workflow เป็น State Machine ในตารางเดียว</strong> (<code>STEPS</code>: from → to → ผู้มีสิทธิ์ดำเนินการ) ใช้ทั้งตรวจสอบสิทธิ์ฝั่ง Server และแจ้ง UI ว่าปุ่มใดใช้งานได้ (<code>can</code>) ทำให้เว็บและแอปไม่ต้องเขียน Logic สิทธิ์ซ้ำ</li>
+      <li><strong>ป้องกันการกดซ้ำและการแก้ไขชนกัน</strong>: อัปเดตแบบมีเงื่อนไขว่าสถานะต้องยังเป็นค่าเดิม หากมีผู้อื่นดำเนินการไปก่อน ระบบจะแจ้งให้รีเฟรชหน้าจอ</li>
+      <li><strong>สิทธิ์อ้างอิงโครงสร้างองค์กร</strong>: Role แผนกของช่าง และสายการอนุมัติจากผังองค์กร โดยงานซ่อมภายนอกหรือการเปลี่ยนชิ้นส่วนต้องได้รับอนุมัติจากผู้บริหาร</li>
+      <li><strong>สร้างประวัติการซ่อมจากงานจริงโดยอัตโนมัติ</strong>: ใบแจ้งซ่อมที่ปิดงานแล้วจะถูกบันทึกเป็นประวัติของทรัพย์สินโดยไม่บันทึกซ้ำ</li>
+      <li><strong>แอป Flutter</strong> ดึงสิทธิ์รายขั้นตอนจาก Server บังคับแนบรูปก่อนซ่อม (เมื่อสร้างใบแจ้งซ่อม) และหลังซ่อม (เมื่อปิดงาน) โดยอัปโหลดรูปให้เสร็จก่อนเรียกขั้นตอนถัดไป และปรับ Unit Test เดิมของแอปให้สอดคล้องกับ Model ใหม่</li>
+    </ul>
+
+    <h4>สถาปัตยกรรม</h4>
+    <figure class="diagram">
+      <svg class="dg" viewBox="0 0 800 240" role="img" aria-labelledby="dg2-t">
+        <title id="dg2-t">เว็บ ERP และแอป Flutter เรียก REST API Express เดียวกัน ซึ่งมี state machine และการตรวจสิทธิ์ เก็บข้อมูลใน MongoDB และสร้างประวัติซ่อมบำรุงอัตโนมัติ</title>
+        <rect class="box" x="20" y="25" width="200" height="80" rx="10"/>
+        <text class="t" x="36" y="54">Web ERP</text>
+        <text class="s" x="36" y="78">React · ใบแจ้งซ่อม / ทรัพย์สิน</text>
+
+        <rect class="box" x="20" y="135" width="200" height="80" rx="10"/>
+        <text class="t" x="36" y="164">Mobile App</text>
+        <text class="s" x="36" y="188">Flutter · ช่างรับงานหน้างาน</text>
+
+        <rect class="box-dark" x="290" y="15" width="250" height="210" rx="10"/>
+        <text class="tw" x="306" y="43">REST API</text>
+        <text class="sw" x="306" y="64">Express + Mongoose</text>
+        <rect class="box-sub" x="306" y="80" width="218" height="62" rx="8"/>
+        <text class="t" x="318" y="104" style="font-size:14px">Repair-flow state machine</text>
+        <text class="s" x="318" y="126">รับเรื่อง → อนุมัติ → ซ่อม → ตรวจรับ</text>
+        <rect class="box-sub" x="306" y="150" width="218" height="62" rx="8"/>
+        <text class="t" x="318" y="174" style="font-size:14px">Permission check</text>
+        <text class="s" x="318" y="196">role · แผนก · สายอนุมัติ</text>
+
+        <rect class="box" x="610" y="25" width="170" height="80" rx="10"/>
+        <text class="t" x="626" y="54">MongoDB</text>
+        <text class="s" x="626" y="78">ใบแจ้งซ่อม · ทรัพย์สิน</text>
+
+        <rect class="box" x="610" y="135" width="170" height="80" rx="10"/>
+        <text class="t" x="626" y="162">ประวัติซ่อมบำรุง</text>
+        <text class="s" x="626" y="184">สร้างอัตโนมัติ</text>
+        <text class="s" x="626" y="202">เมื่องานซ่อม done</text>
+
+        <path class="ar2" d="M226 65 H284"/><text class="lbl" x="232" y="57">REST</text>
+        <path class="ar2" d="M226 175 H284"/><text class="lbl" x="232" y="167">REST</text>
+        <path class="ar2" d="M546 65 H604"/>
+        <path class="ar" d="M546 175 H604"/><text class="lbl" x="552" y="167">sync</text>
+      </svg>
+      <figcaption>API ชุดเดียวให้บริการทั้งเว็บและมือถือ โดยสิทธิ์และสถานะตัดสินที่ฝั่ง Server</figcaption>
+    </figure>
+
+    <h4>ตัวอย่างโค้ด</h4>
+    <div class="code">
+      <div class="code-head"><b>RepairAssetFlowController.js</b><span>ERP backend · ตัดบางส่วนและปรับชื่อ</span></div>
+      <div class="code-why">กำหนด Workflow ทั้งหมดไว้ในตารางเดียว และอัปเดตแบบมีเงื่อนไขเพื่อป้องกันการแก้ไขชนกัน</div>
+<pre><code data-lang="js">const STEPS = {
+  receive:       { from: ['draft', 'waiting_approve'], to: 'waiting_approve', who: 'technician' },
+  change_action: { from: ['confirmed'],                to: 'waiting_approve', who: 'technician' },
+  approve:       { from: ['waiting_approve'],          to: 'confirmed',       who: 'approver' },
+  repaired:      { from: ['confirmed'],                to: 'waiting_accept',  who: 'technician' },
+  accept:        { from: ['waiting_accept'],           to: 'done',            who: 'reporter' },
+  reject:        { from: ['waiting_accept'],           to: 'confirmed',       who: 'reporter' },
+};
+
+// GET → บอก UI ว่าผู้ใช้คนนี้ทำขั้นไหนได้บ้าง
+const can = _.mapValues(STEPS, (step) => step.from.includes(notification.status) &amp;&amp; actor[step.who]);
+
+// PATCH /:id/:step
+const step = STEPS[stepName];
+if (!step) throw new Error('ขั้นตอนไม่ถูกต้อง');
+const notification = await RepairAssetFlowController.findAssetNotification(id);
+if (!step.from.includes(notification.status)) {
+  throw new Error(`ทำขั้นตอนนี้ไม่ได้ (สถานะปัจจุบัน "${notification.status}") กรุณารีเฟรชหน้าจอ`);
+}
+const actor = await RepairAssetFlowController.actor(req, notification);
+if (!actor[step.who]) throw new Error('ไม่มีสิทธิ์ทำขั้นตอนนี้');
+// ... validate ข้อมูลของแต่ละ step แล้วเติมลง set ...
+
+// update เฉพาะเมื่อ status ยังเป็นค่าเดิม → กันสองคนกดพร้อมกัน
+const updated = await RepairNotifications.findOneAndUpdate(
+  { id: +id, status: notification.status },
+  { $set: set, $inc: { form_version: 1 } },
+  { new: true }
+);
+if (!updated) throw new Error('ใบแจ้งซ่อมถูกดำเนินการโดยผู้อื่นแล้ว กรุณารีเฟรชหน้าจอ');</code></pre>
+    </div>
+
+    <details class="more-code">
+      <summary>ดูโค้ดเพิ่มเติม (Sync ประวัติซ่อม · แอป Flutter)</summary>
+
+    <div class="code">
+      <div class="code-head"><b>MaintenanceHistoriesController.js</b><span>ERP backend · ตัดบางส่วนและปรับชื่อ</span></div>
+      <div class="code-why">สร้างประวัติการซ่อมบำรุงจากใบแจ้งซ่อมที่ปิดงานแล้ว โดยไม่บันทึกซ้ำ</div>
+<pre><code data-lang="js">static async syncFromRepairNotifications(assetListId, req) {
+  const notifications = await RepairNotifications.find({
+    asset_list_id: assetListId,
+    status: 'done',
+  }).lean();
+  if (!notifications.length) return;
+
+  // ใบที่เคยบันทึกแล้ว (รวมที่ถูกลบ) จะไม่ถูกสร้างซ้ำ
+  const recorded = await MaintenanceHistories.find({
+    repair_notification_id: { $in: notifications.map((n) => n._id) },
+    withtrash: true,
+  }).select('repair_notification_id').lean();
+  const recordedIds = new Set(recorded.map((r) => String(r.repair_notification_id)));
+  const missing = notifications.filter((n) => !recordedIds.has(String(n._id)));
+  if (!missing.length) return;
+
+  const rows = missing.map((n) => ({
+    asset_list_id: assetListId,
+    repair_notification_id: n._id,
+    date: n.repaired_date || n.working_time || n.updated_at,
+    work_type: 'repair',
+    location: n.action_type === 'external' ? 'external' : 'internal',
+    detail: _.compact([n.doc_no, n.request_detail, n.action_detail]).join(' / '),
+  }));
+  await new MaintenanceHistoriesModel({ req }).model.insertMany(rows);
+}</code></pre>
+    </div>
+
+    <div class="code">
+      <div class="code-head"><b>repair_service.dart + detail_screen.dart</b><span>แอป Flutter · ตัดบางส่วนและปรับชื่อ</span></div>
+      <div class="code-why">แอปไม่ตัดสินสิทธิ์ด้วยตนเอง แต่สอบถาม Server ว่าดำเนินการขั้นตอนใดได้ และอัปโหลดรูปหลังซ่อมให้เสร็จก่อนปิดงาน</div>
+<pre><code data-lang="dart">Future&lt;ApiResponse&lt;Map&lt;String, bool>>> getFlowCan(String id) async {
+  try {
+    final res = await _dio.get('/api/repair-flow/$id');
+    final body = _body(res.data);
+    if (body['success'] == false) {
+      return ApiResponse.error(_serverMessage(body, 'โหลดสิทธิ์ไม่สำเร็จ'));
+    }
+    final can = body['can'];
+    return ApiResponse.ok({
+      if (can is Map)
+        for (final e in can.entries) e.key.toString(): e.value == true,
+    });
+  } on DioException catch (e) {
+    return ApiResponse.error(_msg(e));
+  }
+}
+
+// ปิดงานซ่อม: ฟอร์มบังคับรูปหลังซ่อม → อัปโหลดรูปก่อน แล้วค่อยเรียก step
+Future&lt;void> _assetRepaired() async {
+  // ... เปิด bottom sheet ให้กรอกผลการซ่อม ...
+  final photos = (data.remove('_photos') as List&lt;XFile>?) ?? const [];
+  setState(() => _acting = true);
+  final error = await uploadPhotos(id: widget.id, folderName: folderAfter, photos: photos);
+  if (!mounted) return;
+  setState(() => _acting = false);
+  if (error != null) {
+    _snack(error, failed: true);
+    return;
+  }
+  await _runStep('repaired', data);
+}</code></pre>
+    </div>
+    </details>
+
+    <div class="two">
+      <div>
+        <h4>ผลลัพธ์</h4>
+        <ul>
+          <li>Workflow ครบถ้วน รับเรื่อง → อนุมัติ → ซ่อมเสร็จ → ตรวจรับ (รวมถึงการตีกลับและการเปลี่ยนวิธีซ่อม) จาก API ชุดเดียว ใช้งานได้ทั้งเว็บและมือถือ</li>
+          <li>ประวัติการซ่อมของทรัพย์สินสร้างจากงานจริง โดยไม่ต้องบันทึกข้อมูลซ้ำ</li>
+          <li>มีหลักฐานรูปภาพก่อนและหลังซ่อมของงานเครื่องจักรและยานพาหนะทุกงาน</li>
+        </ul>
+      </div>
+      <div>
+        <h4>สิ่งที่จะปรับปรุงหากพัฒนาใหม่</h4>
+        <div class="honest"><ul>
+          <li>ปัจจุบันการ Sync ประวัติถูกเรียกใน Endpoint สำหรับ<em>อ่าน</em>รายการ (มีการเขียนข้อมูลระหว่างการอ่าน) ควรย้ายไปดำเนินการในขั้น <code>accept</code> เมื่อสถานะเป็น done หรือใช้ Background Job</li>
+          <li>ย้าย ID แผนกและตำแหน่งที่ Hard-code ไว้ไปเป็น Config หรือตารางข้อมูล</li>
+          <li>เขียน Test สำหรับ State Machine เนื่องจากตาราง <code>STEPS</code> สามารถทดสอบในรูปแบบตารางได้โดยง่าย</li>
+        </ul></div>
+      </div>
+    </div>
+  </article>
+
+<!-- ======================= CASE 2: Recruitment ======================= -->
+  <article class="case" id="case-recruit">
+    <div class="case-head">
+      <div class="case-num">CASE 02</div>
+      <h3>เว็บไซต์บริษัท + ระบบรับสมัครงาน</h3>
+      <div class="badges">
+        <span class="badge solo">พัฒนาด้วยตนเอง — ตั้งแต่ UX/UI ถึง Full-stack</span>
+        <span class="badge">19 PRs ใน Repository เว็บไซต์ และ PR ฝั่ง API</span>
+      </div>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">pdf-lib</span><span class="tag">MongoDB</span><span class="tag">Express</span></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h4>ความต้องการ</h4>
+        <p>บริษัทต้องการเว็บไซต์องค์กรใหม่ และระบบรับสมัครงานออนไลน์เพื่อทดแทนใบสมัครกระดาษ โดยฝ่าย HR ยังต้องได้รับใบสมัคร<strong>ในรูปแบบฟอร์มเดิมของบริษัท</strong>เพื่อพิมพ์และจัดเก็บเข้าแฟ้ม</p>
+      </div>
+      <div>
+        <h4>บทบาทหน้าที่</h4>
+        <div class="role-box">
+          <p><strong>พัฒนาด้วยตนเองทั้งหมด</strong> — ออกแบบ UX/UI หน้าเว็บไซต์ ฟอร์มสมัครงาน ระบบหลังบ้านสำหรับ HR/Admin และ API ที่เกี่ยวข้อง</p>
+        </div>
+      </div>
+    </div>
+
+    <h4>แนวทางและการตัดสินใจหลัก</h4>
+    <ul>
+      <li><strong>ฟอร์มสมัครงาน 5 ขั้นตอน</strong> (ข้อมูลส่วนตัว → การศึกษา → ประวัติการทำงาน → ข้อมูลทั่วไป → ไฟล์แนบ) ตรวจสอบข้อมูลแยกแต่ละขั้นตอนพร้อมข้อความภาษาไทย และ Crop รูปถ่ายก่อนอัปโหลด</li>
+      <li><strong>สร้าง PDF โดยเติมข้อมูลลงแบบฟอร์มจริง</strong>: ใช้ pdf-lib โหลด Template PDF ของบริษัท แล้ววาดข้อความ เครื่องหมาย และรูปถ่ายลงตำแหน่งที่กำหนด พร้อมฝังฟอนต์ภาษาไทย (Subset) ได้เอกสารเหมือนฟอร์มกระดาษ สร้างขึ้นเมื่อเปิดดูโดยไม่ต้องจัดเก็บไฟล์ และรองรับ Template มากกว่า 1 แบบ</li>
+      <li><strong>Next.js API Route</strong> ทำหน้าที่เป็นตัวกลางเชื่อมต่อ Backend และสร้าง PDF ฝั่ง Server (Runtime Node.js)</li>
+      <li><strong>ระบบหลังบ้าน</strong>: รายการผู้สมัคร การดูใบสมัครแบบแผ่นงาน การจัดการประกาศรับสมัครงาน และการจัดการ Event (SEO, หลายรูปภาพ, กำหนดรูปปก)</li>
+    </ul>
+
+    <h4>สถาปัตยกรรม</h4>
+    <figure class="diagram">
+      <svg class="dg" viewBox="0 0 800 240" role="img" aria-labelledby="dg3-t">
+        <title id="dg3-t">ผู้สมัครและ HR ใช้เว็บ Next.js ซึ่งมี API route สร้าง PDF และเชื่อม backend Express ที่เก็บข้อมูลใน MongoDB</title>
+        <rect class="box" x="20" y="25" width="190" height="85" rx="10"/>
+        <text class="t" x="36" y="54">ผู้สมัคร</text>
+        <text class="s" x="36" y="76">ฟอร์ม 5 ขั้นตอน</text>
+        <text class="s" x="36" y="95">validate ทุกขั้น · crop รูป</text>
+
+        <rect class="box" x="20" y="135" width="190" height="85" rx="10"/>
+        <text class="t" x="36" y="164">HR / Admin</text>
+        <text class="s" x="36" y="186">ผู้สมัคร · ประกาศงาน</text>
+        <text class="s" x="36" y="205">event · ดู/พิมพ์ PDF</text>
+
+        <rect class="box-dark" x="280" y="15" width="240" height="210" rx="10"/>
+        <text class="tw" x="296" y="43">Next.js (App Router)</text>
+        <text class="sw" x="296" y="64">หน้าเว็บบริษัท + API routes</text>
+        <rect class="box-sub" x="296" y="110" width="208" height="98" rx="8"/>
+        <text class="t" x="310" y="134" style="font-size:14px">PDF route</text>
+        <text class="s" x="310" y="156">pdf-lib + ฟอนต์ไทย</text>
+        <text class="s" x="310" y="175">เติมข้อมูลลง template</text>
+        <text class="s" x="310" y="194">ฟอร์มใบสมัครของบริษัท</text>
+
+        <rect class="box" x="590" y="25" width="190" height="85" rx="10"/>
+        <text class="t" x="606" y="54">Backend API</text>
+        <text class="s" x="606" y="76">Express</text>
+        <text class="s" x="606" y="95">ใบสมัคร · งาน · event</text>
+
+        <rect class="box" x="590" y="135" width="190" height="85" rx="10"/>
+        <text class="t" x="606" y="164">MongoDB</text>
+        <text class="s" x="606" y="186">ใบสมัคร · ตำแหน่งงาน</text>
+
+        <path class="ar" d="M216 67 H274"/>
+        <path class="ar2" d="M216 177 H274"/>
+        <path class="ar2" d="M526 67 H584"/><text class="lbl" x="532" y="59">REST</text>
+        <path class="ar2" d="M685 116 V129"/>
+      </svg>
+      <figcaption>ใบสมัครจัดเก็บเป็นข้อมูล และสร้าง PDF ใหม่ทุกครั้งที่ HR เปิดดู</figcaption>
+    </figure>
+
+    <h4>ภาพหน้าจอ</h4>
+    <figure class="shot-fig">
+      <img src="img/recruit-admin-dashboard.jpg" alt="หน้า Dashboard ระบบหลังบ้านของ HR แสดงจำนวนอีเวนต์ ใบสมัคร ตำแหน่งงาน และกิจกรรมล่าสุด" loading="lazy">
+      <figcaption>ระบบหลังบ้าน HR/Admin — Dashboard สรุปใบสมัคร ตำแหน่งงาน และอีเวนต์ (ข้อมูลทดสอบ)</figcaption>
+    </figure>
+
+    <h4>ตัวอย่างโค้ด</h4>
+    <div class="code">
+      <div class="code-head"><b>lib/pdfApplication.ts</b><span>เว็บบริษัท · ตัดบางส่วนและปรับชื่อ</span></div>
+      <div class="code-why">เติมข้อมูลผู้สมัครลงแบบฟอร์ม PDF เดิมของบริษัท และปรับขนาดรูปถ่ายให้พอดีกรอบโดยคงสัดส่วนเดิม</div>
+<pre><code data-lang="ts">export async function generateApplicationPdf(application: Application, opts: { template?: TemplateKey } = {}) {
+  const { pdfBytes, regularBytes, boldBytes } = await loadAssets(templateFileOf(opts.template));
+
+  const pdf = await PDFDocument.load(pdfBytes);           // template ฟอร์มใบสมัครของบริษัท
+  pdf.registerFontkit(fontkit);
+  const regular = await pdf.embedFont(regularBytes, { subset: true });   // ฟอนต์ไทย
+  const bold = await pdf.embedFont(boldBytes, { subset: true });
+
+  const pages = pdf.getPages();
+  drawPage1(pages[0], application, regular, bold);
+  await drawIdPhoto(pdf, pages[0], application);
+  if (pages[1]) drawPage2(pages[1], application, regular, bold);
+  if (pages[2]) drawPage3(pages[2], application, regular, bold);
+  if (pages[3]) drawPage4(pages[3], application, regular, bold);
+
+  return pdf.save();
+}
+
+async function drawIdPhoto(pdf: PDFDocument, page: PDFPage, app: Application) {
+  const files = app?.attachmentsSection?.files;
+  const file = Array.isArray(files) ? files.find((f: any) => f?.kind === 'idPhoto' &amp;&amp; f?.dataUrl) : null;
+  if (!file) return;
+  const parsed = dataUrlToBytes(file.dataUrl);
+  if (!parsed) return;
+
+  const img = parsed.mime === 'image/png' ? await pdf.embedPng(parsed.bytes) : await pdf.embedJpg(parsed.bytes);
+  const pad = 3;
+  const scale = Math.min((ID_PHOTO_BOX.w - pad * 2) / img.width, (ID_PHOTO_BOX.h - pad * 2) / img.height);
+  const w = img.width * scale;
+  const h = img.height * scale;
+  page.drawImage(img, {
+    x: ID_PHOTO_BOX.x + (ID_PHOTO_BOX.w - w) / 2,   // จัดกึ่งกลางกรอบรูป
+    y: ID_PHOTO_BOX.y + (ID_PHOTO_BOX.h - h) / 2,
+    width: w, height: h,
+  });
+}</code></pre>
+    </div>
+
+    <div class="two">
+      <div>
+        <h4>ผลลัพธ์</h4>
+        <ul>
+          <li>ผู้สมัครสามารถกรอกใบสมัครออนไลน์ได้ครบทุกส่วนตามแบบฟอร์มเดิม</li>
+          <li>ฝ่าย HR สามารถเปิดและพิมพ์ใบสมัครเป็น PDF ในรูปแบบเดียวกับฟอร์มของบริษัทได้ทันที</li>
+          <li>รับผิดชอบงานทั้งหมดด้วยตนเอง ตั้งแต่การออกแบบหน้าจอจนถึง API</li>
+        </ul>
+      </div>
+      <div>
+        <h4>สิ่งที่จะปรับปรุงหากพัฒนาใหม่</h4>
+        <div class="honest"><ul>
+          <li>ใช้ Type ของใบสมัครจริงแทน <code>Record&lt;string, any></code> เพื่อให้ Compiler ช่วยตรวจจับชื่อฟิลด์ที่พิมพ์ผิด</li>
+          <li>แยกพิกัดตำแหน่งบนแบบฟอร์มเป็น Config ของแต่ละ Template แทนการกำหนดตัวเลขในโค้ด</li>
+          <li>เพิ่ม Test เปรียบเทียบผลลัพธ์ PDF กับข้อมูลตัวอย่าง (Snapshot)</li>
+        </ul></div>
+      </div>
+    </div>
+  </article>
+
+<!-- ======================= CASE 3: IoT ======================= -->
+  <article class="case" id="case-iot">
+    <div class="case-head">
+      <div class="case-num">CASE 03</div>
+      <h3>IoT Device Management Platform — ระบบจัดการโคมไฟถนน</h3>
+      <div class="badges">
+        <span class="badge team">งานทีม (นักพัฒนา 5 คน มี Code Review)</span>
+        <span class="badge">Frontend 41 + Backend 19 PRs</span>
+      </div>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">MUI</span><span class="tag">Deck.gl</span><span class="tag">Bun</span><span class="tag">Elysia</span><span class="tag">Drizzle ORM</span><span class="tag">PostgreSQL</span><span class="tag">cron</span><span class="tag">i18n TH/EN</span></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h4>ความต้องการ</h4>
+        <p>บริษัทผู้ผลิตโคมไฟถนน LED/โซลาร์ต้องการระบบกลางสำหรับดูแลโคมที่ติดตั้งแล้ว ได้แก่ การแสดงตำแหน่งและสถานะบนแผนที่ การสั่งเปิด ปิด และหรี่ไฟ การแจ้งเตือนเมื่อโคมขัดข้อง และการจัดการข้อมูลโครงการ → พื้นที่ → ถนน → โคม</p>
+        <p>ข้อมูลอุปกรณ์อยู่บน IoT Cloud ของผู้ผลิตภายนอก จึงต้องดึงข้อมูลมาเชื่อมโยงกับข้อมูลโครงการของบริษัท โดยออกแบบระบบให้รองรับ ~20,000 อุปกรณ์</p>
+      </div>
+      <div>
+        <h4>บทบาทหน้าที่</h4>
+        <div class="role-box">
+          <p><strong>งานทีม</strong> — เป็นผู้พัฒนาหลักฝั่ง Frontend (41 PRs) และพัฒนาฝั่ง Backend (19 PRs) ได้แก่ API ผู้ใช้ บทบาท และสิทธิ์ (RBAC) รวมถึงการเชื่อมต่อ IoT Cloud และการแจ้งเตือน</p>
+          <p>รับผิดชอบหน้า Monitoring Map, Project Management, การจัดการผู้ใช้และสิทธิ์, Import Excel, การแจ้งเตือน Fault, ระบบ 2 ภาษา และ API ที่เกี่ยวข้อง (สิทธิ์ ประวัติการทำงานของโคม และ Notification)</p>
+        </div>
+      </div>
+    </div>
+
+    <h4>แนวทางและการตัดสินใจหลัก</h4>
+    <ul>
+      <li><strong>สิทธิ์ 3 ระดับต่อหน้า</strong> (<code>canView / canEdit / canDelete</code>) พัฒนา API ผู้ใช้ บทบาท และสิทธิ์ฝั่ง Backend โดยจัดเก็บเป็น Permission ของ Role และ Override รายบุคคลได้ โดยส่งให้ Frontend ใช้ซ่อนหรือแสดงเมนูและปุ่มตามสิทธิ์</li>
+      <li><strong>แผนที่ด้วย Deck.gl (WebGL)</strong> เพื่อแสดงจุดโคมจำนวนมากได้อย่างลื่นไหล พร้อมสั่ง DIM และ Refresh จากหน้าแผนที่</li>
+      <li><strong>Cron Job และการเชื่อมต่อ IoT Cloud</strong>: Refresh Token รายชั่วโมง Controller สำหรับ Sync ข้อมูลจาก IoT Cloud และการแจ้งเตือนเมื่อโคมขัดข้อง</li>
+      <li><strong>Import Excel หลายขั้นตอน</strong> (พื้นที่ → ถนน → อุปกรณ์) ตรวจสอบข้อมูลทุกแถวก่อนบันทึก ได้แก่ ต้องระบุชื่อและ UUID พิกัดต้องเป็นตัวเลข ไม่เป็น 0,0 และอยู่ในประเทศไทย และจังหวัดต้องตรงกับโครงการ โดยแสดงข้อผิดพลาดรายแถวทั้งภาษาไทยและภาษาอังกฤษ</li>
+      <li><strong>ประวัติการทำงานของโคมรายตัว</strong> (แรงดัน กระแส กำลังไฟ และค่าการหรี่) ดึงข้อมูลตามช่วงวันที่โดยแปลงเวลาเป็น Asia/Bangkok</li>
+    </ul>
+
+    <h4>สถาปัตยกรรม</h4>
+    <figure class="diagram">
+      <svg class="dg" viewBox="0 0 800 305" role="img" aria-labelledby="dg1-t">
+        <title id="dg1-t">Web app Next.js เรียก API Bun/Elysia ซึ่งเก็บข้อมูลใน PostgreSQL และมี cron job เชื่อม IoT cloud ภายนอกที่ควบคุมโคมไฟถนน</title>
+        <rect class="box" x="20" y="40" width="200" height="115" rx="10"/>
+        <text class="t" x="36" y="68">Web App</text>
+        <text class="s" x="36" y="92">Next.js · MUI · TypeScript</text>
+        <text class="s" x="36" y="112">แผนที่ Deck.gl · TH/EN</text>
+        <text class="s" x="36" y="132">Import Excel + validate</text>
+
+        <rect class="box-dark" x="290" y="20" width="230" height="175" rx="10"/>
+        <text class="tw" x="306" y="48">API Server</text>
+        <text class="sw" x="306" y="70">Bun + Elysia</text>
+        <text class="sw" x="306" y="90">JWT · RBAC view/edit/delete</text>
+        <rect class="box-sub" x="306" y="110" width="198" height="68" rx="8"/>
+        <text class="t" x="320" y="134" style="font-size:14px">Cron jobs</text>
+        <text class="s" x="320" y="155">refresh token รายชั่วโมง</text>
+        <text class="s" x="320" y="171">Sync ข้อมูล · แจ้งเตือน Fault</text>
+
+        <rect class="box" x="590" y="40" width="190" height="115" rx="10"/>
+        <text class="t" x="606" y="68">PostgreSQL</text>
+        <text class="s" x="606" y="92">Drizzle ORM</text>
+        <text class="s" x="606" y="112">โครงการ · พื้นที่ · ถนน</text>
+        <text class="s" x="606" y="132">โคม · ผู้ใช้ · สิทธิ์</text>
+
+        <rect class="box-ext" x="290" y="236" width="230" height="60" rx="10"/>
+        <text class="t" x="306" y="260">IoT Cloud API ภายนอก</text>
+        <text class="s" x="306" y="280">ระบบควบคุมโคมของผู้ผลิต</text>
+
+        <rect class="box-ext" x="590" y="236" width="190" height="60" rx="10"/>
+        <text class="t" x="606" y="260">โคมไฟถนน</text>
+        <text class="s" x="606" y="280">ออกแบบรองรับ ~20,000 ตัว</text>
+
+        <path class="ar2" d="M226 97 H284"/><text class="lbl" x="228" y="88">REST</text>
+        <path class="ar2" d="M526 97 H584"/><text class="lbl" x="534" y="88">SQL</text>
+        <path class="ar2" d="M405 201 V230"/><text class="lbl" x="414" y="221">HTTPS</text>
+        <path class="ar2" d="M526 266 H584"/><text class="lbl" x="534" y="258">IoT</text>
+      </svg>
+      <figcaption>ภาพรวมระบบ (จัดทำใหม่แบบย่อ ไม่มีข้อมูลภายในองค์กร)</figcaption>
+    </figure>
+
+    <h4>ภาพหน้าจอ</h4>
+    <figure class="shot-fig">
+      <img src="img/iot-monitoring.jpg" alt="หน้า Monitoring Map แสดงรายการพื้นที่และถนน สรุปจำนวนโคม และหน้าต่างควบคุมการเปิด ปิด และหรี่แสงโคม" loading="lazy">
+      <figcaption>หน้า Monitoring Map — สรุปจำนวนโคม รายการถนน และหน้าต่างสั่งเปิด ปิด และหรี่ไฟ (ข้อมูลทดสอบ เบลอชื่ออุปกรณ์และตำแหน่ง)</figcaption>
+    </figure>
+
+    <h4>ตัวอย่างโค้ด</h4>
+    <div class="code">
+      <div class="code-head"><b>utils/importValidation.ts</b><span>IoT frontend · ตัดบางส่วน</span></div>
+      <div class="code-why">ตรวจสอบพิกัดในไฟล์ Excel ทุกแถวก่อนส่งเข้า API และคืนข้อผิดพลาดเป็น i18n Key รายช่อง</div>
+<pre><code data-lang="ts">export const THAILAND_BOUNDS = { latMin: 5.5, latMax: 20.5, lngMin: 97, lngMax: 106 };
+
+const checkCoordinates = (row: any): ImportRowError[] => {
+	const rawLat = String(row.latitude ?? '').trim();
+	const rawLng = String(row.longitude ?? '').trim();
+	if (!rawLat &amp;&amp; !rawLng) return [];
+	if (!rawLat || !rawLng)
+		return [{ field: rawLat ? 'longitude' : 'latitude', messageKey: 'IMPORT_ERR_COORD_INCOMPLETE' }];
+
+	const lat = Number(rawLat);
+	const lng = Number(rawLng);
+	if (!isFinite(lat) || !isFinite(lng))
+		return [{ field: 'latitude', messageKey: 'IMPORT_ERR_COORD_NOT_NUMBER' }];
+	if (lat === 0 &amp;&amp; lng === 0)
+		return [{ field: 'latitude', messageKey: 'IMPORT_ERR_COORD_ZERO' }];
+
+	const { latMin, latMax, lngMin, lngMax } = THAILAND_BOUNDS;
+	if (lat &lt; latMin || lat > latMax || lng &lt; lngMin || lng > lngMax)
+		return [{ field: 'latitude', messageKey: 'IMPORT_ERR_COORD_OUT_OF_THAILAND' }];
+	return [];
+};</code></pre>
+    </div>
+
+    <div class="two">
+      <div>
+        <h4>ผลลัพธ์</h4>
+        <ul>
+          <li>ฟีเจอร์หลักผ่าน Code Review และ Merge ครบถ้วน</li>
+          <li>ผ่านรอบทดสอบระบบใหญ่ และปรับปรุงตามผลการทดสอบ</li>
+          <li>ตรวจพบข้อมูลที่ไม่ถูกต้องในไฟล์ Excel ได้ตั้งแต่หน้าจอ ก่อนบันทึกเข้าฐานข้อมูล</li>
+        </ul>
+      </div>
+      <div>
+        <h4>สิ่งที่จะปรับปรุงหากพัฒนาใหม่</h4>
+        <div class="honest"><ul>
+          <li>เขียน Unit Test สำหรับ Pure Function เช่น Validator และตัวแปลงสิทธิ์ ซึ่งในขณะนั้นยังไม่ได้จัดทำ</li>
+          <li>ลดการใช้ <code>any</code> โดยกำหนด Type ให้ Response ของ IoT Cloud และ Permission Object</li>
+          <li>ตารางประวัติโคม: ใช้ Numeric Type กับค่าทางไฟฟ้า และใช้ Composite Index <code>(lamp_id, clock_time)</code> แทน Index แยกคอลัมน์</li>
+          <li>เขียน PR Description ให้ละเอียดยิ่งขึ้น (สิ่งที่แก้ไขและวิธีการทดสอบ)</li>
+        </ul></div>
+      </div>
+    </div>
+  </article>
+
+<!-- ======================= CASE 4: Survey ======================= -->
+  <article class="case" id="case-survey">
+    <div class="case-head">
+      <div class="case-num">CASE 04</div>
+      <h3>ระบบประเมินความพึงพอใจลูกค้า (Enterprise portal)</h3>
+      <div class="badges">
+        <span class="badge solo">พัฒนาด้วยตนเอง</span><span class="badge">หน้าเว็บ (Next.js) และ API</span>
+      </div>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h4>ความต้องการและบทบาทหน้าที่</h4>
+        <p>ฝ่ายขายและฝ่ายบริการต้องการเก็บข้อมูลความพึงพอใจของลูกค้าตามแบบฟอร์มคุณภาพของบริษัท และดูผลแยกรายแผนกและรายพนักงาน โดยรับผิดชอบพัฒนา API สำหรับบันทึกและสรุปผล หน้า Dashboard และออกแบบหน้าแบบประเมินใหม่ด้วย Next.js</p>
+        <h4>แนวทางการพัฒนา</h4>
+        <ul>
+          <li>แบบประเมิน 4 หมวด ให้คะแนน 1–5 และตรวจสอบช่วงค่าที่ระดับ Schema</li>
+          <li>คำนวณค่าเฉลี่ยรายหมวดและภาพรวม สรุปผลรายแผนกและรายพนักงาน กรองตามช่วงวันที่ และส่งออกรายงาน</li>
+          <li>จัดเก็บหมวดและข้อคำถามในตาราง <code>SECTIONS</code> เมื่อบริษัทออกแบบฟอร์มฉบับใหม่ จึงแก้ไขเฉพาะตารางนี้ โดยโค้ดสรุปผลเดิมยังใช้งานต่อได้</li>
+        </ul>
+      </div>
+      <div>
+        <h4>สถาปัตยกรรม</h4>
+        <figure class="diagram">
+          <svg class="dg" viewBox="0 0 400 300" role="img" aria-labelledby="dg4-t">
+            <title id="dg4-t">ลูกค้ากรอกแบบประเมินบนเว็บ ส่งเข้า API Express บันทึกใน MongoDB แล้วสรุปผลให้ dashboard</title>
+            <rect class="box" x="15" y="15" width="170" height="70" rx="10"/>
+            <text class="t" x="29" y="42">ลูกค้า</text>
+            <text class="s" x="29" y="64">แบบประเมิน 4 หมวด</text>
+            <rect class="box" x="215" y="15" width="170" height="70" rx="10"/>
+            <text class="t" x="229" y="42">MongoDB</text>
+            <text class="s" x="229" y="64">คะแนน 1–5 รายข้อ</text>
+            <rect class="box-dark" x="15" y="115" width="370" height="70" rx="10"/>
+            <text class="tw" x="29" y="143">REST API · Express</text>
+            <text class="sw" x="29" y="165">ค่าเฉลี่ยรายหมวด · สรุปรายแผนก / รายพนักงาน</text>
+            <rect class="box" x="15" y="215" width="370" height="70" rx="10"/>
+            <text class="t" x="29" y="242">Dashboard สำหรับฝ่ายงาน</text>
+            <text class="s" x="29" y="264">กรองช่วงวันที่ · export รายงาน</text>
+            <path class="ar" d="M100 91 V109"/>
+            <path class="ar2" d="M300 91 V109"/>
+            <path class="ar" d="M200 191 V209"/>
+          </svg>
+        </figure>
+      </div>
+    </div>
+
+    <h4>ภาพหน้าจอ</h4>
+    <figure class="shot-fig">
+      <img src="img/survey-dashboard.jpg" alt="Dashboard ผลการประเมิน แสดงคะแนนเฉลี่ย 4 หมวด กราฟเรดาร์ และคะแนนรายข้อ" loading="lazy">
+      <figcaption>Dashboard ผลการประเมิน — ค่าเฉลี่ย 4 หมวด และคะแนนรายข้อ (ข้อมูลทดสอบ แบบฟอร์มฉบับแรก)</figcaption>
+    </figure>
+
+    <details class="more-code">
+      <summary>ดูโค้ดเพิ่มเติม (การคำนวณคะแนนรายแผนก)</summary>
+    <div class="code">
+      <div class="code-head"><b>CustomerFeedbackController.js</b><span>ERP backend · ตัดบางส่วน</span></div>
+      <div class="code-why">หมวดและข้อคำถามอยู่ในตาราง <code>SECTIONS</code> การคำนวณจึงไม่ขึ้นกับจำนวนข้อคำถาม</div>
+<pre><code data-lang="js">function avgFields(doc, fields) {
+  const vals = fields.map((f) => doc[f]).filter((v) => typeof v === 'number');
+  if (!vals.length) return 0;
+  return parseFloat((vals.reduce((a, b) => a + b, 0) / vals.length).toFixed(2));
+}
+
+function computeSections(doc) {
+  return {
+    quality: avgFields(doc, SECTIONS.quality),
+    delivery: avgFields(doc, SECTIONS.delivery),
+    staff: avgFields(doc, SECTIONS.staff),
+    improve: avgFields(doc, SECTIONS.improve),
+    overall: avgFields(doc, RATING_FIELDS),
+  };
+}
+
+// สรุปรายแผนก
+const deptMap = {};
+for (const doc of all) {
+  const deptId = doc.employee_department_id || 0;
+  if (!deptMap[deptId]) deptMap[deptId] = { employee_department_id: deptId, docs: [] };
+  deptMap[deptId].docs.push(doc);
+}
+const result = Object.values(deptMap).map((dept) => {
+  const scores = dept.docs.map(computeSections);
+  const avg = (key) => parseFloat((scores.reduce((a, b) => a + b[key], 0) / scores.length).toFixed(2));
+  return { employee_department_id: dept.employee_department_id, count: dept.docs.length,
+           quality: avg('quality'), delivery: avg('delivery'), staff: avg('staff'),
+           improve: avg('improve'), overall: avg('overall') };
+});</code></pre>
+    </div>
+    </details>
+
+    <h4>สิ่งที่จะปรับปรุงหากพัฒนาใหม่</h4>
+    <div class="honest"><ul>
+      <li>ปัจจุบันโหลดคำตอบทั้งหมดมาคำนวณใน Node เมื่อข้อมูลมีปริมาณมากขึ้นควรใช้ MongoDB Aggregation (<code>$group</code>) ให้ฐานข้อมูลเป็นผู้คำนวณ</li>
+      <li>เพิ่ม Unit Test สำหรับฟังก์ชันคำนวณค่าเฉลี่ย (เป็น Pure Function ที่ทดสอบได้ง่าย)</li>
+    </ul></div>
+  </article>
+
+<!-- ======================= SIDE PROJECT ======================= -->
+  <article class="case side" id="side-project">
+    <div class="case-num">SIDE PROJECT · PROTOTYPE</div>
+    <h3>Retail Ops Workspace (demo — ข้อมูลจำลองทั้งหมด)</h3>
+    <div class="badges"><span class="badge solo">พัฒนาด้วยตนเอง · Repository สาธารณะบน GitHub</span><span class="badge">มี Live Demo</span></div>
+    <p style="margin-top:12px">ต้นแบบระบบงานภายในองค์กรสำหรับทุกฝ่ายในบริษัท ได้แก่ สำนักงาน สาขา คลังสินค้า และผู้บริหาร พัฒนาด้วยตนเองเพื่อทดลองรวมงานของทุกแผนกไว้ในระบบเดียว โดยมีฟีเจอร์ดังนี้</p>
+    <ul>
+      <li>ระบบนัดหมายและจองห้องประชุมที่ป้องกันการจองเวลาซ้อนกัน</li>
+      <li>Work-order kanban แยกรายแผนก</li>
+      <li>ผังองค์กร ข้อมูลพนักงานและตำแหน่ง และแผนที่สาขาและคลังสินค้าแบบ 3D</li>
+    </ul>
+    <p>ข้อมูลทั้งหมดเป็นข้อมูลจำลอง ยังไม่เชื่อมต่อฐานข้อมูลและระบบล็อกอินจริง (มี Prisma schema สำหรับ PostgreSQL เตรียมไว้)</p>
+    <figure class="shot-fig">
+      <img src="img/demo-dashboard.png" alt="หน้า Dashboard ของ Retail Ops Workspace แสดงจำนวนพนักงาน ตำแหน่ง งานที่กำลังดำเนินการ งานเกินกำหนด และงานแยกตามแผนก" loading="lazy">
+      <figcaption>Dashboard — ภาพรวมงานของทุกแผนก (ข้อมูลจำลอง)</figcaption>
+    </figure>
+    <div class="shot-pair">
+      <figure class="shot-fig">
+        <img src="img/demo-work-orders.png" alt="หน้าการ์ดงานแยกตามแผนก พร้อมสถานะ Backlog / กำลังดำเนินการ / เสร็จสิ้น" loading="lazy">
+        <figcaption>การ์ดงานแยกรายแผนก</figcaption>
+      </figure>
+      <figure class="shot-fig">
+        <img src="img/demo-retail.png" alt="หน้า Operations Dashboard แสดงยอดขาย คำสั่งซื้อ ช่องทางการขาย และผลการดำเนินงานของสาขา" loading="lazy">
+        <figcaption>Ops Dashboard — ยอดขาย ช่องทางการขาย และสาขา</figcaption>
+      </figure>
+    </div>
+    <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">React Hook Form + Zod</span><span class="tag">Recharts</span><span class="tag">React Flow</span><span class="tag">MapLibre</span><span class="tag">Three.js</span><span class="tag">Tailwind</span></div>
+    <div class="btns" style="margin-top:16px">
+      <a class="btn btn-primary" href="https://retail-ops-workspace.vercel.app" rel="noopener">ดู Live Demo</a>
+      <a class="btn btn-outline" href="https://github.com/phanudechtf/retail-ops-workspace" rel="noopener">ดูโค้ดบน GitHub</a>
+    </div>
+  </article>
+  </div>
+</section>
+
+<!-- ======================= OTHER WORK ======================= -->
+<section id="other" aria-labelledby="other-title">
+  <div class="wrap">
+    <div class="eyebrow">Other work</div>
+    <h2 class="sec-title" id="other-title">ผลงานอื่น</h2>
+    <p class="sec-lead">ผลงานก่อนเริ่มงานปัจจุบัน ได้แก่ โครงงานจบการศึกษา งานระหว่างการฝึกงาน และงานออกแบบ UX/UI</p>
+    <div class="others">
+      <article class="other">
+        <img src="img/other-ai-writer.jpg" alt="หน้าแรกของเว็บแอปพลิเคชัน AI Content Writer Assistant" loading="lazy">
+        <div class="other-body">
+          <div class="badges"><span class="badge solo">พัฒนาด้วยตนเอง</span><span class="badge">โครงงานจบการศึกษา</span></div>
+          <h3>AI Content Writer Assistant</h3>
+          <p>เว็บแอปพลิเคชันช่วยเขียนบทความ SEO โพสต์โซเชียลมีเดีย และสคริปต์วิดีโอ โดยเลือกโมเดล AI ได้ (ChatGPT / Gemini / Claude)</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">AI API</span><span class="tag">Figma</span></div>
+        </div>
+      </article>
+      <article class="other">
+        <img src="img/other-canvas-studio.jpg" alt="หน้าเว็บไซต์ Canvas Studio บนเดสก์ท็อปและมือถือ" loading="lazy">
+        <div class="other-body">
+          <div class="badges"><span class="badge solo">พัฒนาด้วยตนเอง</span><span class="badge">ระหว่างฝึกงาน</span></div>
+          <h3>Canvas Studio — เว็บไซต์จองสตูดิโอ</h3>
+          <p>ระบบจองสตูดิโอออนไลน์สำหรับลูกค้า พร้อมระบบหลังบ้านให้ผู้ดูแลยืนยันหรือยกเลิกการจอง รองรับการแนบสลิป การขอใบกำกับภาษี และ 2 ภาษา</p>
+          <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Figma</span></div>
+          <a class="other-link" href="https://canvasstudio.in.th" rel="noopener">canvasstudio.in.th →</a>
+        </div>
+      </article>
+      <article class="other">
+        <img src="img/other-kuswap.jpg" alt="หน้าจอแอป KU SWAP แสดงการค้นหา โปรไฟล์ แต้ม และคำขอแลกเปลี่ยน" loading="lazy">
+        <div class="other-body">
+          <div class="badges"><span class="badge">UX/UI · Figma</span></div>
+          <h3>KU SWAP — แอปแลกเปลี่ยนสินค้ามือสอง</h3>
+          <p>ออกแบบแอปพลิเคชันมือถือสำหรับนักศึกษาในการแลกเปลี่ยนสินค้ามือสองด้วยระบบแต้ม ได้แก่ การลงประกาศ การค้นหา คำขอแลกเปลี่ยน และโปรไฟล์</p>
+          <div class="tags"><span class="tag">Figma</span><span class="tag">Mobile UX/UI</span></div>
+        </div>
+      </article>
+      <article class="other">
+        <img src="img/other-tierra.jpg" alt="งานออกแบบเว็บไซต์บริษัทออกแบบสถาปัตยกรรม 4 หน้า" loading="lazy">
+        <div class="other-body">
+          <div class="badges"><span class="badge">UX/UI · Figma</span></div>
+          <h3>TIERRA — เว็บไซต์บริษัทออกแบบสถาปัตยกรรม</h3>
+          <p>ออกแบบเว็บไซต์นำเสนอผลงาน Housing / Interior พร้อมหน้า About, Clients และ Contact</p>
+          <div class="tags"><span class="tag">Figma</span><span class="tag">Web UX/UI</span></div>
+        </div>
+      </article>
+      <article class="other">
+        <img src="img/other-thoongthong.jpg" alt="งานออกแบบหน้าติดต่อของเว็บไซต์ตลาดถุงทอง ฟู้ดวิลล่า" loading="lazy">
+        <div class="other-body">
+          <div class="badges"><span class="badge">UX/UI · Figma</span></div>
+          <h3>Thoongthong Food Villa — เว็บไซต์ตลาด</h3>
+          <p>ออกแบบเว็บไซต์ตลาด 2 ภาษา ประกอบด้วยผังร้านค้า ข่าวสาร แกลเลอรี และแบบฟอร์มติดต่อ</p>
+          <div class="tags"><span class="tag">Figma</span><span class="tag">Web UX/UI</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= SKILLS ======================= -->
+<section id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2 class="sec-title" id="skills-title">ทักษะ</h2>
+    <p class="sec-lead">ทักษะที่ใช้ในการปฏิบัติงานจริงและระหว่างการฝึกงาน</p>
+    <div class="skills">
+      <div class="skill"><h3>Languages</h3><div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">PHP</span><span class="tag">Dart</span></div></div>
+      <div class="skill"><h3>Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Tailwind</span><span class="tag">MUI</span><span class="tag">TanStack Query</span><span class="tag">React Hook Form</span><span class="tag">Redux Toolkit</span><span class="tag">Deck.gl</span><span class="tag">Leaflet / Google Maps</span></div></div>
+      <div class="skill"><h3>Backend</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Bun</span><span class="tag">Elysia</span><span class="tag">REST</span><span class="tag">JWT</span><span class="tag">RBAC</span><span class="tag">cron</span></div></div>
+      <div class="skill"><h3>Database</h3><div class="tags"><span class="tag">PostgreSQL + Drizzle</span><span class="tag">MongoDB + Mongoose</span><span class="tag">MySQL</span></div></div>
+      <div class="skill"><h3>Mobile</h3><div class="tags"><span class="tag">Flutter / Dart</span><span class="tag">อยู่ระหว่างพัฒนาทักษะ</span></div></div>
+      <div class="skill"><h3>Tools &amp; workflow</h3><div class="tags"><span class="tag">Git / PR workflow</span><span class="tag">Docker</span><span class="tag">PM2</span><span class="tag">Figma</span><span class="tag">Claude Code</span></div></div>
+    </div>
+
+    <div class="skill" style="margin-top:18px">
+      <h3>ประสบการณ์และการศึกษา</h3>
+      <p style="margin:0 0 6px"><strong>Full-stack Developer</strong> — บริษัท แอลอีดี ออนโฮม เทรดดิ้ง จำกัด (ผู้ผลิตโคมไฟถนน LED/โซลาร์) · ก.ย. 2568 – ปัจจุบัน</p>
+      <p style="margin:0 0 6px"><strong>Full-stack Developer Intern</strong> — บริษัท ชาร์โคล ดีไซน์ จำกัด · พ.ค. – พ.ย. 2566 · พัฒนาเว็บไซต์จองสตูดิโอ Canvas Studio ด้วยตนเอง (Figma, Illustrator, HTML/CSS/JS, PHP + MySQL)</p>
+      <p style="margin:0"><strong>วท.บ. วิทยาการคอมพิวเตอร์ (ภาคพิเศษ)</strong> — มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา · ปีการศึกษา 2563 – 2567</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2 id="contact-title">ช่องทางการติดต่อ</h2>
+        <p>สนใจตำแหน่ง Full-stack Developer และงานพัฒนาระบบภายในองค์กร โดยเฉพาะองค์กรที่ต้องการนักพัฒนาซึ่งออกแบบระบบจากความต้องการของเจ้าของงานได้ด้วยตนเอง สะดวกปฏิบัติงานในกรุงเทพฯ ฝั่งตะวันตก หรือ Work from Home</p>
+      </div>
+      <dl>
+        <dt>อีเมล</dt><dd><a href="mailto:phanudech.tf@gmail.com">phanudech.tf@gmail.com</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/phanudechtf" rel="noopener">phanudechtf</a></dd>
+        <dt>ที่อยู่</dt><dd>เขตบางแค กรุงเทพฯ</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">โค้ดตัวอย่างตัดมาเพียงบางส่วนและปรับชื่อเรียบร้อยแล้ว · ปรับปรุงล่าสุด ธ.ค. 2569</div>
+</footer>
+
+<script>
+/* Tiny syntax highlighter for the code excerpts (comments, strings, keywords, numbers). No dependencies. */
+(function () {
+  var KW = {
+    js: 'const|let|var|if|else|return|await|async|for|of|in|try|catch|throw|new|export|function|static|class|type|switch|case|break|default|true|false|null|undefined',
+    dart: 'final|const|if|else|return|await|async|for|in|try|on|catch|true|false|null|is|as|void|Future'
+  };
+  KW.ts = KW.js;
+  var esc = function (s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+  document.querySelectorAll('pre code[data-lang]').forEach(function (el) {
+    var src = el.textContent;
+    var re = new RegExp(
+      '(\\/\\/[^\\n]*)' +                                            // 1 comment
+      '|(\'(?:\\\\.|[^\'\\\\\\n])*\'|"(?:\\\\.|[^"\\\\\\n])*"|`(?:\\\\.|[^`\\\\])*`)' + // 2 string
+      '|\\b(' + KW[el.dataset.lang] + ')\\b' +                       // 3 keyword
+      '|\\b(\\d+(?:\\.\\d+)?)\\b', 'g');                             // 4 number
+    var out = '', last = 0, m;
+    while ((m = re.exec(src))) {
+      out += esc(src.slice(last, m.index));
+      var cls = m[1] ? 'c' : m[2] ? 's' : m[3] ? 'k' : 'n';
+      out += '<span class="tok-' + cls + '">' + esc(m[0]) + '</span>';
+      last = re.lastIndex;
+    }
+    el.innerHTML = out + esc(src.slice(last));
+  });
+})();
+</script>
+</body>
+</html>
