@@ -741,7 +741,10 @@ const result = Object.values(deptMap).map((dept) => {
     <ul>
       <li>ระบบนัดหมายและจองห้องประชุมที่ป้องกันการจองเวลาซ้อนกัน</li>
       <li>Work-order kanban แยกรายแผนก</li>
-      <li>ผังองค์กร ข้อมูลพนักงานและตำแหน่ง และแผนที่สาขาและคลังสินค้าแบบ 3D</li>
+      <li><strong>แผนที่สาขาแบบ 3D</strong> (MapLibre): 21 สาขา แสดงอาคาร 3 มิติ คลิกสาขาเพื่อซูมเข้าดูข้อมูล กรองตามประเภทสาขาและสาขาที่ยอดต่ำกว่าเป้า</li>
+      <li><strong>โกดังสินค้าแบบ 3D</strong> (Three.js): ชั้นวางสินค้าแยกสีตามหมวด หมุนและซูมได้ คลิกชั้นวางเพื่อดูสินค้าในแต่ละช่อง และแจ้งช่องที่สินค้าใกล้หมด</li>
+      <li><strong>สต๊อกและคลังสินค้า</strong>: คงเหลือ ยอดจอง จุดสั่งซื้อ และสถานะ (ปกติ / ต้องสั่งเพิ่ม / หมดสต๊อก) แยกตามที่จัดเก็บ</li>
+      <li>ผังองค์กร ข้อมูลพนักงานและตำแหน่ง</li>
     </ul>
     <p>ข้อมูลทั้งหมดเป็นข้อมูลจำลอง ยังไม่เชื่อมต่อฐานข้อมูลและระบบล็อกอินจริง (มี Prisma schema สำหรับ PostgreSQL เตรียมไว้)</p>
     <figure class="shot-fig">
@@ -758,6 +761,20 @@ const result = Object.values(deptMap).map((dept) => {
         <figcaption>Ops Dashboard — ยอดขาย ช่องทางการขาย และสาขา</figcaption>
       </figure>
     </div>
+    <div class="shot-pair">
+      <figure class="shot-fig">
+        <img src="img/demo-branch-map-3d.jpg" alt="แผนที่สาขาแบบ 3D แสดงอาคารสามมิติรอบสาขา Pathum Wan Flagship พร้อมรายการสาขาด้านซ้าย" loading="lazy">
+        <figcaption>แผนที่สาขา 3D — ซูมเข้าสาขาที่เลือก</figcaption>
+      </figure>
+      <figure class="shot-fig">
+        <img src="img/demo-warehouse-3d.png" alt="โกดังสินค้าแบบ 3D แสดงชั้นวางสินค้าแยกสีตามหมวด พร้อมรายการชั้นวางและจำนวนสินค้า" loading="lazy">
+        <figcaption>โกดัง 3D — ชั้นวางแยกสีตามหมวดสินค้า</figcaption>
+      </figure>
+    </div>
+    <figure class="shot-fig">
+      <img src="img/demo-stock.png" alt="หน้าสต๊อกและคลังสินค้า แสดง SKU คงเหลือ ยอดจอง จุดสั่งซื้อ และสถานะสินค้า" loading="lazy">
+      <figcaption>สต๊อกและคลังสินค้า — คงเหลือ จุดสั่งซื้อ และสถานะ (ข้อมูลจำลอง)</figcaption>
+    </figure>
     <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">React Hook Form + Zod</span><span class="tag">Recharts</span><span class="tag">React Flow</span><span class="tag">MapLibre</span><span class="tag">Three.js</span><span class="tag">Tailwind</span></div>
     <div class="btns" style="margin-top:16px">
       <a class="btn btn-primary" href="https://retail-ops-workspace.vercel.app" rel="noopener">ดู Live Demo</a>
